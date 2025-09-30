@@ -8,6 +8,8 @@ import Login from "./pages/Login";
 import Cart from "./pages/Cart";
 import Offers from "./components/Offers";
 import Footer from "./components/Footer";
+import Authform from "./pages/Authform";
+import AddProduct from "./pages/Addproduct";
 
 function App() {
   return (
@@ -39,10 +41,11 @@ function App() {
             path="/accessories"
             element={<><Shopcategory category="accessories" /><Footer /></>}
           />
+          <Route path="/add-product"element={<><AddProduct /></>}></Route>
           <Route path="/beauty" element={<><Shopcategory category="beauty" /><Footer /></>} />
           <Route path="/product/:productid" element={<Product />} />
           <Route path="/cart" element={<Cart />} />
-          <Route path="/login" element={<Login />} />
+          <Route path="/auth" element={<Authform />} />
         </Routes>
 
        
